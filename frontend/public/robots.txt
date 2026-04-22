@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /quiz
+Disallow: /review
+Disallow: /corpus
+Disallow: /verify
+
+Sitemap: https://studywithcoach.com/sitemap.xml
